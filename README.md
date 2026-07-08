@@ -46,6 +46,8 @@ The final product is a scientifically validated catalog of SEP-contaminated inte
 ├── STEPS_load_data_reader.py
 ├── Cross_validation.py
 ├── GOES_Flarelist/
+├── steps_ps/
+├── steps_im/
 ├── README.md
 └── User_Manual.pdf
 ```
